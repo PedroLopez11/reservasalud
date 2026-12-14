@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E030 · repo=PedroLopez11/reservasalud · rama=main · commit=211c53a · hora=2026-12-14T17:58:15Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/{owner}/{repo}/rulesets
+
+[{"id":28506811,"name":"main protegida","target":"branch","source_type":"Repository","source":"PedroLopez11/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5YM2eizgGy-rs","_links":{"self":{"href":"https://api.github.com/repos/PedroLopez11/reservasalud/rulesets/28506811"},"html":{"href":"https://github.com/PedroLopez11/reservasalud/rules/28506811"}},"created_at":"2026-12-01T20:23:08.673+01:00","updated_at":"2026-12-01T20:23:08.717+01:00"}]
+== CÓDIGO DE SALIDA: 0

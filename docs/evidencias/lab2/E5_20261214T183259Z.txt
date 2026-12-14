@@ -1,0 +1,135 @@
+== EVIDENCIA E5 · alumno=E030 · repo=PedroLopez11/reservasalud · rama=docs/bitacora-sesion-1 · commit=211c53a · hora=2026-12-14T18:32:59Z
+== QUÉ DEMUESTRA: Hotspots y bus factor del historial; V(G) con Ruff
+== ORDEN: bash -c git log --
+format= --name-only | grep -v '^$' | sort | uniq -c | sort -rn | head -8; git shortlog -sn HEAD --
+src/citas_api/servicio_citas.py; ruff check src --select C901 --config 'lint.mccabe.max-complexity=1' --
+output-format concise
+
+commit 211c53a291822f19eaf97e898522180f4ab925f0
+Merge: 6e95013 3a30637
+Author: PedroLopez11 <plopez39@alu.ucam.edu>
+Date:   Tue Dec 1 20:25:06 2026 +0100
+
+    Merge pull request #4 from PedroLopez11/ci/dependabot
+    
+    ci/dependabot
+
+commit 3a30637760fc300291168950241a96b7a58baa47
+Author: Pedro Lopez <plopez39@alu.ucam.edu>
+Date:   Tue Dec 1 20:23:30 2026 +0100
+
+    ci: configurar Dependabot para pip y github-actions
+
+commit 6e9501313f260af630ebfe82bf3622f4cb4c3f78
+Author: PedroLopez11 <plopez39@alu.ucam.edu>
+Date:   Tue Dec 1 20:14:41 2026 +0100
+
+    chore: activar la plantilla de Pull Request (#2)
+
+commit cfe4e60f47b62eaa5b9d1248efec816e928db2ff
+Author: Pedro Lopez <plopez39@alu.ucam.edu>
+Date:   Tue Dec 1 20:13:57 2026 +0100
+
+    chore: activar la plantilla de Pull Request
+
+commit 245e60646c4359e9aac535f232dd6651e126fb47
+Author: Profesorado de Calidad de Software <calidad@reservasalud.test>
+Date:   Mon Nov 23 09:00:00 2026 +0100
+
+    chore: punto de partida del Lab 2
+
+commit 17f99b01a74f9eb6096fe289e6a9740397ba28f0
+Author: Irene Sáez <irene.saez@reservasalud.test>
+Date:   Mon Oct 26 16:30:00 2026 +0100
+
+    feat(dominio): módulo agenda para la refactorización
+
+commit 98ac8bc9f64edf08a2f15ab40d82beed5b4efa03
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon May 11 07:58:00 2026 +0200
+
+    hotfix horario hasta 19:30
+
+commit 159bcb1f5b170b14b9c3fd68a95ef3e54e2aaedc
+Author: Irene Sáez <irene.saez@reservasalud.test>
+Date:   Mon Apr 13 12:00:00 2026 +0200
+
+    docs: README
+
+commit 22b61df5e8b36005e6bc63031fcea4154b280f49
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon Mar 2 18:27:00 2026 +0100
+
+    quitar espacios del teléfono también en el historial
+
+commit af6ec613029833578c2a03506a8d043f5f792b1a
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon Feb 9 20:15:00 2026 +0100
+
+    wip justificantes
+
+commit 789924990c153b20510e7f680f9193bc3bfaf7f3
+Author: Óscar Lema <oscar.lema@reservasalud.test>
+Date:   Mon Jan 12 09:40:00 2026 +0100
+
+    no permitir fines de semana
+
+commit 4b5193f23234df150964235e88480ed980ee000c
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon Dec 1 13:02:00 2025 +0100
+
+    validar teléfono
+
+commit b3a06b41732d55714517346b84f163095757ef5f
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon Nov 17 21:48:00 2025 +0100
+
+    historial de paciente
+
+commit 416c94e1d0873af81ab7b4254fa2027f2dc7e6a0
+Author: Irene Sáez <irene.saez@reservasalud.test>
+Date:   Mon Nov 3 10:20:00 2025 +0100
+
+    docker compose para desarrollo
+
+commit 6b825eecafd02801629393da39dd95805418c979
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon Oct 20 08:55:00 2025 +0200
+
+    arreglo cancelar: 24h y SMS
+
+commit 6f6bbe5350acb8974f7859cc8a5fac2216151797
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon Oct 6 22:31:00 2025 +0200
+
+    cancelar citas
+
+commit 647748c8521c1ac646443bf76a91ebd8fe867720
+Author: Óscar Lema <oscar.lema@reservasalud.test>
+Date:   Mon Sep 29 11:05:00 2025 +0200
+
+    fix: cardiología dura 45 minutos
+
+commit dffee9d78be3305b8b208dda6562575fe7620bc5
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon Sep 15 23:10:00 2025 +0200
+
+    añadir SMS de confirmación
+
+commit d241a078836d16874ac694bd80a71fc017fb4186
+Author: Marta Ruiz <marta.ruiz@reservasalud.test>
+Date:   Mon Sep 8 19:42:00 2025 +0200
+
+    Primera versión de la API de citas
+bash: line 2: --name-only: command not found
+     9	Marta Ruiz
+     3	Irene Sáez
+     2	Pedro Lopez
+     2	PedroLopez11
+     2	Óscar Lema
+     1	Profesorado de Calidad de Software
+bash: line 3: src/citas_api/servicio_citas.py: Permission denied
+bash: line 3: ruff: command not found
+bash: line 4: output-format: command not found
+
+== CÓDIGO DE SALIDA: 127
