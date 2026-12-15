@@ -1,0 +1,23 @@
+== EVIDENCIA E14a · alumno=E030 · repo=PedroLopez11/reservasalud · rama=ci/gates-g0-g2 · commit=3af6bd8 · hora=2026-12-15T11:36:59Z
+== QUÉ DEMUESTRA: G1 SAST: Semgrep bloquea una consulta SQL construida por concatenación (regla sql-construida-con-cadenas)
+== ORDEN: bash -c gh run view 49530475161 --log-failed 2>&1 | grep -iE 'sql-construida|_demo_inseguro|finding|rule|block' | head -20; echo '--- checks del PR #20 ---'; gh pr checks 20 2>&1
+
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.0384262Z   Scanning 16 files tracked by git with 152 Code rules:
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.0401306Z   Scanning 16 files with 152 python rules.
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.3256255Z │ 2 Code Findings │
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.3257526Z     src/citas_api/adaptadores/_demo_inseguro.py
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.3259208Z           ❰❰ Blocking ❱❱
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.3264775Z    ❯❯❱ semgrep.sql-construida-con-cadenas
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.3265096Z           ❰❰ Blocking ❱❱
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.3313823Z  • Findings: 2 (2 blocking)
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.3314268Z  • Rules run: 152
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-15T11:34:02.3317389Z Ran 152 rules on 16 files: 2 findings.
+--- checks del PR #20 ---
+G1 · SAST (Semgrep)	fail	24s	https://github.com/PedroLopez11/reservasalud/actions/runs/49530475161/job/152493150332	
+G1 · Build, estilo, arquitectura y pruebas	pass	44s	https://github.com/PedroLopez11/reservasalud/actions/runs/49530475161/job/152493149889	
+G1 · SCA (Trivy)	pass	29s	https://github.com/PedroLopez11/reservasalud/actions/runs/49530475161/job/152493150445	
+G2 · SonarQube Cloud (Sonar way)	pass	54s	https://github.com/PedroLopez11/reservasalud/actions/runs/49530475161/job/152493624753	
+SonarCloud	pass	6s	https://github.com/PedroLopez11/reservasalud/runs/152494116971	
+SonarCloud Code Analysis	pass	27s	https://sonarcloud.io/dashboard?id=PedroLopez11_reservasalud&pullRequest=20	
+
+== CÓDIGO DE SALIDA: 1
