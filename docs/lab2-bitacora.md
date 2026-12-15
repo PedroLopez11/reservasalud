@@ -21,26 +21,6 @@
 - No ha pasado. Error: 409 La cita ya ha pasado
 - Faltan al menos 24 horas. Error: 409 Solo se puede cancelar con 24 horas de antelación
 
-## Mapa de componentes de `reservar`
-
-```mermaid
-flowchart LR
-    C["Navegador o curl"]
-    M["main.py<br/>(FastAPI)"]
-    S["ServicioCitas<br/>reservar()"]
-    P[("PostgreSQL")]
-    T["Servidor SMTP<br/>(Mailpit)"]
-    R["Reloj del sistema"]
-
-    C -->|"POST /citas"| M
-    M -->|"servicio.reservar(datos)"| S
-    S -->|"create_engine: SELECT e INSERT"| P
-    S -->|"smtplib.SMTP: aviso al paciente"| T
-    S -->|"datetime.now()"| R
-
-
-Salen 3 flechas rojas de `ServicioCitas` hacia algo que no es Python puro: PostgreSQL, el servidor SMTP y el reloj del sistema.
-
 Qué significa para probar `reservar` sin arrancar Docker:
 
 - No se puede: el constructor ya se conecta a PostgreSQL para crear las tablas y falla antes de llegar a ninguna regla.
