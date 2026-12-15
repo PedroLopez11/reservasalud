@@ -1,10 +1,5 @@
 # Bitácora del Lab 2 · ReservaSalud
 
-Una entrada por sesión: qué hice, qué medí, qué me bloqueó y cómo lo resolví.
-Las cifras que pide la guía se copian aquí; el anexo de evidencias las referencia.
-
-## Sesión 1 (Partes 0 a C)
-
 ## Reglas de negocio
 
 `reservar`:
@@ -103,9 +98,3 @@ Ruff no lista las funciones con V(G) = 1, pero también suman: `servicio_citas.p
 - Los 36 minutos salen de los scripts de shell, no de la API.
 - El ratio no ve que `reservar` tiene V(G) 13, que el 80 % de los cambios son de una persona ni que faltan pruebas.
 - Tampoco cuenta como deuda que el reloj, la base de datos y el SMTP estén dentro de la clase.
-
-## Sesión 2 (Partes D a F)
-
-## Sesión 3 (Partes G y H)
-
-## Sesión 4 (Partes I y J)
