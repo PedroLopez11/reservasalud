@@ -1,0 +1,15 @@
+== EVIDENCIA E14b · alumno=E030 · repo=PedroLopez11/reservasalud · rama=ci/gates-g0-g2 · commit=7b197c8 · hora=2026-12-15T11:46:39Z
+== QUÉ DEMUESTRA: G3: el ruleset de main exige 1 aprobación y Code Owners; el PR #19 queda bloqueado sin revisión
+== ORDEN: bash -c echo '== Regla pull_request del ruleset =='; gh api repos/{owner}/{repo}/rulesets/28506811 --jq '.rules[] | select(.type=="pull_request") | .parameters | {required_approving_review_count, require_code_owner_review, dismiss_stale_reviews_on_push}'; echo '== Checks obligatorios =='; gh api repos/{owner}/{repo}/rulesets/28506811 --jq '.rules[] | select(.type=="required_status_checks") | .parameters.required_status_checks[].context'; echo '== Estado del PR #19 =='; gh pr view 19 --json number,mergeable,mergeStateStatus,reviewDecision
+
+== Regla pull_request del ruleset ==
+{"dismiss_stale_reviews_on_push":true,"require_code_owner_review":true,"required_approving_review_count":1}
+== Checks obligatorios ==
+G1 · Build, estilo, arquitectura y pruebas
+G1 · SAST (Semgrep)
+G1 · SCA (Trivy)
+G2 · SonarQube Cloud (Sonar way)
+== Estado del PR #19 ==
+{"mergeStateStatus":"BLOCKED","mergeable":"MERGEABLE","number":19,"reviewDecision":"REVIEW_REQUIRED"}
+
+== CÓDIGO DE SALIDA: 0

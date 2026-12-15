@@ -1,0 +1,11 @@
+# Lista de permitidos de gitleaks para ReservaSalud (G0).
+# sonar-project.properties guarda identificadores PÚBLICOS de SonarQube Cloud
+# (projectKey y organization), no secretos. El token real vive en el secreto
+# SONAR_TOKEN de GitHub, nunca en el repositorio. Se mantienen las reglas por
+# defecto (useDefault) para seguir detectando secretos reales en el resto.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Identificadores públicos de SonarQube Cloud en sonar-project.properties"
+paths = ['''sonar-project\.properties''']

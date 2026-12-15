@@ -1,0 +1,8 @@
+== EVIDENCIA E10b · alumno=E030 · repo=PedroLopez11/reservasalud · rama=ci/gates-g0-g2 · commit=86bf040 · hora=2026-12-15T11:51:53Z
+== QUÉ DEMUESTRA: Pruebas unitarias en verde con Docker parado
+== ORDEN: bash -c docker ps --format "{{.Names}}"; pytest -m "not caracterizacion" -q
+
+.............                                                            [100%]
+13 passed, 31 deselected in 0.38s
+
+== CÓDIGO DE SALIDA: 0
