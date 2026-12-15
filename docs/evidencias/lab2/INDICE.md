@@ -8,3 +8,5 @@
 | E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261214T200333Z.txt](E9_20261214T200333Z.txt) | `5d8a3a8` |  |
 | E11a | Prueba de fuego: dos contratos rotos | [E11a_20261215T091642Z.txt](E11a_20261215T091642Z.txt) | `a4ae428` |  |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261215T091642Z.txt](E11b_20261215T091642Z.txt) | `a4ae428` |  |
+| E12a | G0: Gitleaks bloquea un secreto | [E12a_20261215T094302Z.txt](E12a_20261215T094302Z.txt) | `8c6359d` |  |
+| E12b | G0: import-linter bloquea un import prohibido | [E12b_20261215T094303Z.txt](E12b_20261215T094303Z.txt) | `8c6359d` |  |
