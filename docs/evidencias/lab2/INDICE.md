@@ -12,3 +12,4 @@
 | E12b | G0: import-linter bloquea un import prohibido | [E12b_20261215T094303Z.txt](E12b_20261215T094303Z.txt) | `8c6359d` |  |
 | E13a | G1 SCA: Trivy bloquea la CVE de python-multipart; el quality gate queda en rojo | [E13a_20261215T112755Z.txt](E13a_20261215T112755Z.txt) | `859f3bb` |  |
 | E13b | G1 y G2 en verde tras eliminar python-multipart: los cuatro checks del pipeline pasan | [E13b_20261215T113054Z.txt](E13b_20261215T113054Z.txt) | `9e01fdf` |  |
+| E14a | G1 SAST: Semgrep bloquea una consulta SQL construida por concatenación (regla sql-construida-con-cadenas) | [E14a_20261215T113659Z.txt](E14a_20261215T113659Z.txt) | `3af6bd8` |  |
