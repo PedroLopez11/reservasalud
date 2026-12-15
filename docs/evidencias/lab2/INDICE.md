@@ -1,0 +1,7 @@
+# Índice de evidencias · Lab 2 · E030
+
+| ID | Qué demuestra | Archivo | Commit | Enlace (PR, ejecución del pipeline o Release) |
+|---|---|---|---|---|
+| E7a | Prueba de inyección SQL en rojo antes de corregir | [E7a_20261214T190356Z.txt](E7a_20261214T190356Z.txt) | `952697d` |  |
+| E7b | Prueba de inyección SQL en verde tras la consulta parametrizada | [E7b_20261214T190357Z.txt](E7b_20261214T190357Z.txt) | `80eccbd` |  |
+| E6 | Suite de caracterización completa en verde | [E6_20261214T190358Z.txt](E6_20261214T190358Z.txt) | `80eccbd` |  |
