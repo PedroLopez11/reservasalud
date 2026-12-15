@@ -15,3 +15,5 @@
 | E14a | G1 SAST: Semgrep bloquea una consulta SQL construida por concatenación (regla sql-construida-con-cadenas) | [E14a_20261215T113659Z.txt](E14a_20261215T113659Z.txt) | `3af6bd8` |  |
 | E14b | G3: el ruleset de main exige 1 aprobación y Code Owners; el PR #19 queda bloqueado sin revisión | [E14b_20261215T114639Z.txt](E14b_20261215T114639Z.txt) | `7b197c8` |  |
 | E14c | G3: intentar fusionar el #19 sin aprobación es rechazado por el ruleset de main | [E14c_20261215T114641Z.txt](E14c_20261215T114641Z.txt) | `7b197c8` |  |
+| E10a | Medición: cinco ejecuciones de cada suite (G.8) | [E10a_20261215T115132Z.txt](E10a_20261215T115132Z.txt) | `86bf040` |  |
+| E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261215T115153Z.txt](E10b_20261215T115153Z.txt) | `86bf040` |  |
