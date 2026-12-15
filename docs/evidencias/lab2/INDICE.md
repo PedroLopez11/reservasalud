@@ -6,3 +6,5 @@
 | E7b | Prueba de inyección SQL en verde tras la consulta parametrizada | [E7b_20261214T190357Z.txt](E7b_20261214T190357Z.txt) | `80eccbd` |  |
 | E6 | Suite de caracterización completa en verde | [E6_20261214T190358Z.txt](E6_20261214T190358Z.txt) | `80eccbd` |  |
 | E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261214T200333Z.txt](E9_20261214T200333Z.txt) | `5d8a3a8` |  |
+| E11a | Prueba de fuego: dos contratos rotos | [E11a_20261215T091642Z.txt](E11a_20261215T091642Z.txt) | `a4ae428` |  |
+| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261215T091642Z.txt](E11b_20261215T091642Z.txt) | `a4ae428` |  |
