@@ -1,0 +1,30 @@
+== EVIDENCIA E13a · alumno=E030 · repo=PedroLopez11/reservasalud · rama=ci/gates-g0-g2 · commit=859f3bb · hora=2026-12-15T11:27:55Z
+== QUÉ DEMUESTRA: G1 SCA: Trivy bloquea la CVE de python-multipart; el quality gate queda en rojo
+== ORDEN: bash -c gh run view 49526117150 --log-failed 2>&1 | grep -iE 'CVE-20|python-multipart|Total:|HIGH|CRITICAL|Vulnerability' | head -25; echo '--- checks del PR #19 ---'; gh pr checks 19 2>&1
+
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:08:58.4966365Z   severity: HIGH,CRITICAL
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:02.7962713Z [36;1mset_env_var_if_provided "TRIVY_SEVERITY" "$INPUT_SEVERITY" "UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL"[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:02.7990276Z   INPUT_SEVERITY: HIGH,CRITICAL
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:02.8603683Z 2026-12-15T11:09:02Z	INFO	[vulndb] Downloading vulnerability DB...
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6379598Z 2026-12-15T11:09:07Z	INFO	[vuln] Vulnerability scanning is enabled
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6419915Z If you're an OSS maintainer and Trivy has detected vulnerabilities in your project that you believe are not actually exploitable, consider issuing a VEX (Vulnerability Exploitability eXchange) statement.
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6423251Z Total: 4 (HIGH: 4, CRITICAL: 0)
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6424555Z │     Library      │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                            Title                             │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6426247Z │ python-multipart │ CVE-2024-53981 │ HIGH     │ fixed  │ 0.0.17            │ 0.0.18        │ python-multipart: python-multipart has a DoS via deformation │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6427599Z │                  │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-53981                   │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6429139Z │                  │ CVE-2026-24486 │          │        │                   │ 0.0.22        │ python-multipart: Python-Multipart: Arbitrary file write via │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6429797Z │                  │                │          │        │                   │               │ path traversal vulnerability                                 │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6430620Z │                  │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-24486                   │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6431888Z │                  │ CVE-2026-42561 │          │        │                   │ 0.0.27        │ python-multipart: python-multipart: Denial of Service via    │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6433149Z │                  │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-42561                   │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6434876Z │                  │ CVE-2026-53539 │          │        │                   │ 0.0.30        │ python-multipart: Python-Multipart: Denial of Service via    │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T11:09:07.6436073Z │                  │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-53539                   │
+--- checks del PR #19 ---
+G1 · SCA (Trivy)	fail	20s	https://github.com/PedroLopez11/reservasalud/actions/runs/49526117150/job/152477970942	
+G1 · Build, estilo, arquitectura y pruebas	pass	39s	https://github.com/PedroLopez11/reservasalud/actions/runs/49526117150/job/152477971579	
+G1 · SAST (Semgrep)	pass	22s	https://github.com/PedroLopez11/reservasalud/actions/runs/49526117150/job/152477971759	
+G2 · SonarQube Cloud (Sonar way)	pass	52s	https://github.com/PedroLopez11/reservasalud/actions/runs/49526117150/job/152478393334	
+SonarCloud	pass	3s	https://github.com/PedroLopez11/reservasalud/runs/152478899201	
+SonarCloud Code Analysis	pass	27s	https://sonarcloud.io/dashboard?id=PedroLopez11_reservasalud&pullRequest=19	
+
+== CÓDIGO DE SALIDA: 1
