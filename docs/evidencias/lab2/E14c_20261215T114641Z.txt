@@ -1,0 +1,9 @@
+== EVIDENCIA E14c · alumno=E030 · repo=PedroLopez11/reservasalud · rama=ci/gates-g0-g2 · commit=7b197c8 · hora=2026-12-15T11:46:41Z
+== QUÉ DEMUESTRA: G3: intentar fusionar el #19 sin aprobación es rechazado por el ruleset de main
+== ORDEN: gh pr merge 19 --merge
+
+X Pull request #19 is not mergeable: the base branch policy prohibits the merge.
+To have the pull request merged after all the requirements have been met, add the `--auto` flag.
+To use administrator privileges to immediately merge the pull request, add the `--admin` flag.
+
+== CÓDIGO DE SALIDA: 1

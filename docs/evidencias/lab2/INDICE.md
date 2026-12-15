@@ -13,3 +13,5 @@
 | E13a | G1 SCA: Trivy bloquea la CVE de python-multipart; el quality gate queda en rojo | [E13a_20261215T112755Z.txt](E13a_20261215T112755Z.txt) | `859f3bb` |  |
 | E13b | G1 y G2 en verde tras eliminar python-multipart: los cuatro checks del pipeline pasan | [E13b_20261215T113054Z.txt](E13b_20261215T113054Z.txt) | `9e01fdf` |  |
 | E14a | G1 SAST: Semgrep bloquea una consulta SQL construida por concatenación (regla sql-construida-con-cadenas) | [E14a_20261215T113659Z.txt](E14a_20261215T113659Z.txt) | `3af6bd8` |  |
+| E14b | G3: el ruleset de main exige 1 aprobación y Code Owners; el PR #19 queda bloqueado sin revisión | [E14b_20261215T114639Z.txt](E14b_20261215T114639Z.txt) | `7b197c8` |  |
+| E14c | G3: intentar fusionar el #19 sin aprobación es rechazado por el ruleset de main | [E14c_20261215T114641Z.txt](E14c_20261215T114641Z.txt) | `7b197c8` |  |
