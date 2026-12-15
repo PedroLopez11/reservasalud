@@ -1,0 +1,19 @@
+== EVIDENCIA E3 · alumno=E030 · repo=PedroLopez11/reservasalud · rama=docs/bitacora-sesion-1 · commit=211c53a · hora=2026-12-14T18:01:53Z
+== QUÉ DEMUESTRA: Reserva creada, historial y SMS en Mailpit
+== ORDEN: bash -c curl -s -X POST
+localhost:18000/citas -H "content-type: application/json" -d "{\"paciente\":\"Paciente Prueba
+Tres\",\"telefono\":\"600 111 444\",\"especialidad\":\"cardiologia\",\"inicio\":\"2026-12-
+15T11:00:00\"}"; echo; curl -s localhost:18000/pacientes/600111444/citas; echo; curl -s
+localhost:18025/api/v1/messages | python3 -m json.tool | grep -E "\"(Address|Snippet)\""
+
+curl: (2) no URL specified
+curl: try 'curl --help' or 'curl --manual' for more information
+bash: line 2: localhost:18000/citas: No such file or directory
+
+[]
+curl: (2) no URL specified
+curl: try 'curl --help' or 'curl --manual' for more information
+bash: line 5: localhost:18025/api/v1/messages: No such file or directory
+Expecting value: line 1 column 1 (char 0)
+
+== CÓDIGO DE SALIDA: 1
