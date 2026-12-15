@@ -1,0 +1,12 @@
+== EVIDENCIA E13b · alumno=E030 · repo=PedroLopez11/reservasalud · rama=ci/gates-g0-g2 · commit=9e01fdf · hora=2026-12-15T11:30:54Z
+== QUÉ DEMUESTRA: G1 y G2 en verde tras eliminar python-multipart: los cuatro checks del pipeline pasan
+== ORDEN: bash -c gh pr checks 19 2>&1
+
+G1 · Build, estilo, arquitectura y pruebas	pass	29s	https://github.com/PedroLopez11/reservasalud/actions/runs/49529589899/job/152490097045	
+G1 · SAST (Semgrep)	pass	23s	https://github.com/PedroLopez11/reservasalud/actions/runs/49529589899/job/152490097402	
+G1 · SCA (Trivy)	pass	22s	https://github.com/PedroLopez11/reservasalud/actions/runs/49529589899/job/152490097609	
+G2 · SonarQube Cloud (Sonar way)	pass	55s	https://github.com/PedroLopez11/reservasalud/actions/runs/49529589899/job/152490420062	
+SonarCloud	pass	3s	https://github.com/PedroLopez11/reservasalud/runs/152490923555	
+SonarCloud Code Analysis	pass	28s	https://sonarcloud.io/dashboard?id=PedroLopez11_reservasalud&pullRequest=19	
+
+== CÓDIGO DE SALIDA: 0

@@ -1,0 +1,18 @@
+== EVIDENCIA E10a · alumno=E030 · repo=PedroLopez11/reservasalud · rama=ci/gates-g0-g2 · commit=86bf040 · hora=2026-12-15T11:51:32Z
+== QUÉ DEMUESTRA: Medición: cinco ejecuciones de cada suite (G.8)
+== ORDEN: bash scripts/medir_suites.sh
+
+31 passed, 13 deselected in 2.99s
+31 passed, 13 deselected in 2.47s
+31 passed, 13 deselected in 2.56s
+31 passed, 13 deselected in 2.58s
+31 passed, 13 deselected in 2.47s
+13 passed, 31 deselected in 0.36s
+13 passed, 31 deselected in 0.35s
+13 passed, 31 deselected in 0.36s
+13 passed, 31 deselected in 0.37s
+13 passed, 31 deselected in 0.36s
+car 31 pruebas · media 2.203 s · 71.1 ms/prueba
+uni 13 pruebas · media 0.023 s · 1.8 ms/prueba
+
+== CÓDIGO DE SALIDA: 0
